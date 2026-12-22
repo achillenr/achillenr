@@ -21,6 +21,6 @@
 
 ## Compétences
 
-- **Maîtrise** : Assembleur, C, Java, Win32, Shell
-- **Autres technos utilisées dans mes projets** : Rust, C++, Python, TypeScript, React, Vite, Node.js
+- **Maîtrise** : Assembleur, C, Java, Python, Angular (TypeScript, HTML/CSS), Win32, Shell
+- **Autres technos utilisées dans mes projets** : Rust, C++, React, Vite, Node.js
 - **Outillage & Qualité** : Git, GitHub Actions CI, `Makefile`, Dependabot, tests automatisés
