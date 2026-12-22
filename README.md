@@ -1,6 +1,6 @@
 # Salut, je suis Achille (`achillenr`)
 
-Étudiant en informatique & ingénierie logicielle — je conçois des outils systèmes, compilateurs, applications de sécurité et moteurs graphiques interactifs (Rust, C/C++, Python, TypeScript, Java).
+Étudiant à l'**ESIEA** — je conçois des outils systèmes, compilateurs, applications de sécurité et moteurs graphiques interactifs.
 
 ---
 
@@ -19,8 +19,8 @@
 
 ---
 
-## Stack principale
+## Compétences
 
-- **Systèmes & bas niveau** : Rust, C, C++, x86-64 (PE32+), Win32 / NTFS
-- **Applications & Web** : Python, TypeScript, React, Vite, Java, Node.js
+- **Maîtrise** : Assembleur, C, Java, Win32, Shell
+- **Autres technos utilisées dans mes projets** : Rust, C++, Python, TypeScript, React, Vite, Node.js
 - **Outillage & Qualité** : Git, GitHub Actions CI, `Makefile`, Dependabot, tests automatisés
